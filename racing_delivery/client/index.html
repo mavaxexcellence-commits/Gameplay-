@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>🏎️ Turbo Podium</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="start-screen">
+    <h1>🏎️ TURBO PODIUM 🏆</h1>
+    <div class="subtitle">10 voitures s'élancent. Seules 3 monteront sur le podium.</div>
+
+    <div class="rules-card">
+      <div>🏁 <b>But :</b> termine dans le top 3 sur 10 voitures.</div>
+      <div>🚧 <b>Obstacles :</b> un choc te coûte un ❤️ et te renvoie en dernière position.</div>
+      <div>🧪 <b>Potions :</b> boost de vitesse temporaire.</div>
+      <div>🔑 <b>Clés :</b> à collecter pour les missions journalières.</div>
+      <div>⚡ <b>Énergie :</b> chaque course coûte de l'énergie.</div>
+    </div>
+
+    <div id="car-picker"></div>
+
+    <button id="play-btn">🎮 COURSE (<span id="energy-cost-label">2</span>⚡)</button>
+
+    <div class="menu-row">
+      <button class="menu-btn" id="shop-btn">🛒 Garage</button>
+      <button class="menu-btn" id="missions-btn">📋 Missions</button>
+      <button class="menu-btn" id="spin-btn">🎡 Roue</button>
+      <button class="menu-btn" id="lb-btn">🏆 Classement</button>
+      <button class="menu-btn" id="music-btn">🎵 Musique</button>
+      <button class="menu-btn" id="lang-toggle">🇬🇧 EN</button>
+    </div>
+
+    <div id="menu-currency">
+      <span><img class="cur-icon" id="cur-energy-icon"><span id="menu-energy">0</span>/<span id="menu-energy-max">10</span></span>
+      <span><img class="cur-icon" id="cur-coin-icon"><span id="menu-coins">0</span></span>
+      <span><img class="cur-icon" id="cur-gem-icon"><span id="menu-gems">0</span></span>
+      <span><img class="cur-icon" id="cur-key-icon"><span id="menu-keys">0</span></span>
+      <span><img class="cur-icon" id="cur-ticket-icon"><span id="menu-tickets">0</span></span>
+    </div>
+    <div id="energy-timer"></div>
+  </div>
+
+  <div id="hud">
+    <div class="hud-left">
+      <div id="hearts-display"></div>
+      <div id="position-display">8<sup>e</sup> / 10</div>
+    </div>
+    <div id="race-progress-wrap"><div id="race-progress-fill"></div></div>
+    <div class="hud-right">
+      <div class="hud-pill"><img id="hud-key-icon" class="cur-icon">×<span id="hud-keys">0</span></div>
+      <div class="hud-pill"><img id="hud-potion-icon" class="cur-icon">×<span id="hud-potions">0</span></div>
+    </div>
+  </div>
+
+  <div id="boost-indicator"></div>
+
+  <div id="beat-flash"></div>
+  <div id="music-mini-toggle">🎵</div>
+  <audio id="music-audio" loop></audio>
+
+  <div id="game-container"></div>
+
+  <div id="lane-controls">
+    <button id="lane-left">◀</button>
+    <button id="lane-right">▶</button>
+  </div>
+
+<script src="phaser.min.js"></script>
+<script src="assets.js"></script>
+<script src="game.js"></script>
+</body>
+</html>

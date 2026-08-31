@@ -1,0 +1,1 @@
+{"events":{"input":"client movement input","state":"authoritative room snapshot","join":"room join","leave":"room leave"},"tickRate":20,"maxRoomCapacity":150}

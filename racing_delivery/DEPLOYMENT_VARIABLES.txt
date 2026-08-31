@@ -1,0 +1,11 @@
+PHONE NOTE
+Dotfiles such as .env.example may be hidden by Android file managers. This project does not depend on a .env.example file. Copy ENVIRONMENT_EXAMPLE.txt values into your hosting provider's Environment Variables / Secrets screen. Never upload real passwords to GitHub.
+
+10K+ REAL-TIME NOTE
+The browser connects to a Game Server over WebSocket. Each game room has one authoritative Game Server owner. Redis coordinates matchmaking/presence/pub-sub. The database stores durable data only; movement ticks are not written to the database.
+
+SCALE STARTING POINT
+10K CCU: 3-6 game-server instances, depending on measured CPU/network load.
+100K CCU: multiple regional fleets and Redis Cluster.
+1M CCU: multi-region room sharding, regional fleets, HA data services, global routing and serious load testing.
+These are starting points, not guaranteed capacities. Benchmark the actual game.

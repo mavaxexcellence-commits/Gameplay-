@@ -1,0 +1,4 @@
+cd api-server
+npm install
+Set the variables from ENVIRONMENT.txt in your terminal/hosting dashboard
+npm start

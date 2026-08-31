@@ -1,0 +1,14 @@
+services:
+  api:
+    build: ./api-server
+    environment:
+      PORT: 3000
+      DATABASE_URL: ${DATABASE_URL}
+  game:
+    build: ./game-server
+    environment:
+      PORT: 3001
+      REDIS_URL: ${REDIS_URL}
+      CLIENT_ORIGIN: ${CLIENT_ORIGIN}
+  redis:
+    image: redis:7-alpine
